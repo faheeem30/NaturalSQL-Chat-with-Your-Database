@@ -1,0 +1,1 @@
+{"sales_cleaned.db": {"type": "csv", "tables": ["sales_cleaned"], "source": "sales_cleaned.csv"}, "sample_ecommerce.db": {"type": "sqlite", "tables": ["products", "customers", "orders"], "source": "sample_ecommerce.db"}}
